@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahnaf Hasan — 3D Artist &amp; 3D Generalist</title>
+  <meta name="description" content="3D Artist portfolio of Ahnaf Hasan, Multimedia and Creative Technology (MCT) student at Daffodil International University, specializing in 3D modeling, texturing, and rendering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Minimal Studio Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand">
+        <span class="brand-name">Ahnaf Hasan</span>
+        <span class="brand-role">3D Artist</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#works" class="nav-link">Selected Works</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="hero-kicker">3D Artist &amp; 3D Generalist &bull; DIU MCT</p>
+          <h1 class="hero-title">Ahnaf Hasan</h1>
+          <p class="hero-subtitle">
+            Multimedia and Creative Technology student crafting stylized characters, architectural visualizations, organic sculpts, and hard-surface assets with a dedicated focus on <strong>3D modeling</strong> and <strong>3D texturing</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary">View Selected Works &darr;</a>
+            <a href="#about" class="btn btn-secondary">About &amp; Background</a>
+          </div>
+        </div>
+
+        <figure class="hero-feature">
+          <img src="./assets/images/mosque-architecture.jpg" alt="Modern minimalist 3D kitchen interior visualization by Ahnaf Hasan" />
+          <figcaption>Featured Render &mdash; Grand Desert Mosque Exterior
+</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Selected Works (Primary Portfolio Showcase) -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-header works-header">
+          <div>
+            <span class="section-tag">Portfolio Gallery</span>
+            <h2 class="section-title">Selected 3D Works</h2>
+            <p class="section-desc">Original 3D modeling, sculpting, texturing, and lighting renders. Select any project to inspect it in full presentation view.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter 3D projects">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Works</button>
+            <button type="button" class="filter-btn" data-filter="character" role="tab" aria-selected="false">Characters &amp; Sculpting</button>
+            <button type="button" class="filter-btn" data-filter="architecture" role="tab" aria-selected="false">Architecture</button>
+            <button type="button" class="filter-btn" data-filter="hardsurface" role="tab" aria-selected="false">Hard-Surface</button>
+          </div>
+        </div>
+
+        <!-- Editorial Masonry-Style Grid preserving natural render aspect ratios -->
+        <div class="works-gallery" id="works-gallery"></div>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section class="section section-alt" id="about">
+      <div class="container split-section">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Focused on Form, Surface &amp; Visual Storytelling</h2>
+        </div>
+
+        <div class="about-body">
+          <p class="lead">
+            I am <strong>Ahnaf Hasan</strong>, a student in the Department of Multimedia and Creative Technology (MCT) at Daffodil International University.
+          </p>
+          <p>
+            My creative work centers on 3D modeling, texturing, rendering, and digital visual creation—spanning organic anatomy studies, stylized character look development, architectural exteriors and interiors, and weathered hard-surface props. Alongside 3D production, I also work with graphic design, video editing, and basic 3D animation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container split-section">
+        <div class="section-header">
+          <span class="section-tag">Academic Profile</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <article class="edu-card">
+          <h3>Daffodil International University (DIU)</h3>
+          <p class="edu-dept">Department of Multimedia and Creative Technology (MCT)</p>
+          <p class="edu-faculty">Faculty of Science and Information Technology</p>
+          <dl class="edu-meta">
+            <div>
+              <dt>Batch</dt>
+              <dd>38</dd>
+            </div>
+            <div>
+              <dt>Student ID</dt>
+              <dd>251-40-039</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Creative Skills</h2>
+          <p class="section-desc">Core disciplines across 3D asset production and digital media.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-item">
+            <h3>3D Modeling</h3>
+            <p>Organic sculpting, stylized character forms, architectural structures, and hard-surface props.</p>
+          </article>
+          <article class="skill-item">
+            <h3>3D Texturing</h3>
+            <p>Surface detailing, weathered metal wear, stone and wood shaders, and organic skin tones.</p>
+          </article>
+          <article class="skill-item">
+            <h3>3D Rendering</h3>
+            <p>Studio and natural lighting setups, camera framing, material look development, and clean final outputs.</p>
+          </article>
+          <article class="skill-item">
+            <h3>Graphic Design</h3>
+            <p>Visual composition, typography balance, and presentation graphics supporting creative assets.</p>
+          </article>
+          <article class="skill-item">
+            <h3>Video Editing</h3>
+            <p>Sequencing, pacing, color adjustment, and assembling visual reels and digital media edits.</p>
+          </article>
+          <article class="skill-item">
+            <h3>Basic 3D Animation</h3>
+            <p>Foundational object movement, camera motion, and simple character staging for renders.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p>
+            Available for creative 3D modeling, texturing, and visual rendering collaborations.
+          </p>
+          <div class="contact-details">
+            <p><strong>Ahnaf Hasan</strong> &mdash; 3D Artist / 3D Generalist</p>
+            <p>Department of Multimedia and Creative Technology (MCT)</p>
+            <p>Daffodil International University (DIU)</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contact-name">Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Your Email</label>
+            <input type="email" id="contact-email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Share details about your 3D project or inquiry..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Ahnaf Hasan &mdash; 3D Artist Portfolio (DIU MCT, Batch 38).</p>
+      <a href="#hero" class="back-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Large Project Presentation / Gallery Lightbox Modal -->
+  <div class="lightbox" id="project-lightbox" hidden>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+      <div class="lightbox-topbar">
+        <div>
+          <span class="section-tag" id="lb-category">Category</span>
+          <h3 id="lb-title">Project Title</h3>
+        </div>
+        <button type="button" class="lightbox-close" id="close-lightbox" aria-label="Close gallery presentation">&times;</button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button type="button" class="stage-nav stage-prev" id="lb-prev" aria-label="Previous render">&larr;</button>
+        <img id="lb-image" src="" alt="" />
+        <button type="button" class="stage-nav stage-next" id="lb-next" aria-label="Next render">&rarr;</button>
+      </div>
+
+      <div class="lightbox-thumbs" id="lb-thumbs" aria-label="Project renders"></div>
+
+      <div class="lightbox-details">
+        <p id="lb-description"></p>
+        <div class="lightbox-meta">
+          <span id="lb-focus"></span>
+          <span id="lb-counter"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
